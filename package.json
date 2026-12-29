@@ -1,0 +1,10 @@
+{
+  "name": "dataforge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Turn any CSV file into a clean, professional PDF report instantly.",
+  "scripts": {
+    "dev": "bash scripts/dev.sh",
+    "start": "bash scripts/dev.sh"
+  }
+}
